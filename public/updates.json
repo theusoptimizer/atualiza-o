@@ -1,6 +1,6 @@
 {
   "app": {
-    "version": "1.4",
+    "version": "1.5",
     "pkg": "https://atualiza-o-fe6p.onrender.com/release/CloudFire-Update.pkg"
   },
   "webman": {
